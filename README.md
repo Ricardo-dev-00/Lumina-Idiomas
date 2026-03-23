@@ -1,10 +1,10 @@
-# E-learn
+# Lumina Idiomas
 
 Landing page responsiva de uma plataforma de ensino online, desenvolvida com HTML5 e CSS3 puros, sem JavaScript.
 
 ## Visão Geral
 
-Este projeto apresenta uma interface moderna, minimalista e colorida para uma plataforma de e-learning com foco em UI/UX. A página foi construída em abordagem mobile first e inclui navegação responsiva, hero section, blocos institucionais, cards de programas, newsletter e rodapé.
+Este projeto apresenta uma interface moderna, minimalista e colorida para a plataforma Lumina Idiomas, com foco em UI/UX. A página foi construída em abordagem mobile first e inclui navegação responsiva, hero section, blocos institucionais, cards de programas, newsletter e rodapé.
 
 ## Recursos
 
@@ -45,6 +45,12 @@ Como o projeto é estático, basta abrir o arquivo [index.html](index.html) no n
 
 Se preferir rodar com um servidor local simples no VS Code, você pode usar uma extensão como Live Server.
 
+## Deploy
+
+A página publicada está disponível em:
+
+- https://ricardo-dev-00.github.io/Lumina-Idiomas/
+
 ## Personalização
 
 Os principais pontos de personalização estão em [styles.css](styles.css):
@@ -70,10 +76,3 @@ O projeto inclui:
 - As imagens da página são carregadas a partir do Unsplash
 - A fonte Poppins é carregada via Google Fonts
 - Para uso totalmente offline, recomenda-se baixar as imagens e hospedar a fonte localmente ou usar uma alternativa do sistema
-
-## Próximos Passos Sugeridos
-
-- mover imagens externas para uma pasta local do projeto
-- adicionar favicon
-- conectar o formulário da newsletter a um backend ou serviço de captura
-- publicar a página em um host estático, como GitHub Pages, Netlify ou Vercel
